@@ -1,4 +1,4 @@
-<img src="./bloom.svg?v=2" width="100%" alt="Krish · Making It Work" />
+<img src="https://raw.githubusercontent.com/krish02git/krish02git/7d5fc5afba2acf946739dbfedd8fadf3c58d1f77/bloom.svg" width="100%" alt="Krish · Making It Work" />
 
 
 ### Tools I use
