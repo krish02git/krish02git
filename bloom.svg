@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 230" width="960" height="230">
-<title>Krish · Full-stack developer</title>
+<title>Krish · Making It Work</title>
 <defs>
  <linearGradient id="night" x2="1" y2=".3"><stop stop-color="#140f20"/><stop offset="1" stop-color="#401832"/></linearGradient>
  <linearGradient id="sun" x2="0" y2="1"><stop stop-color="#ffdccd"/><stop offset="1" stop-color="#ff4893"/></linearGradient>
@@ -19,5 +19,5 @@
 <use href="#star" x="537" y="60"/><use href="#star" x="587" y="136"/><use href="#star" x="458" y="177"/><use href="#star" x="649" y="32"/>
 <text x="48" y="56" fill="#ff99c4" font-family="monospace" font-size="17" letter-spacing="3">@KRISH02GIT</text>
 <text x="44" y="139" font-family="Arial,sans-serif" font-weight="bold" font-size="88" letter-spacing="-4" fill="#fff4f9">Krish<tspan fill="#ff64aa">.</tspan></text>
-<text x="49" y="185" fill="#ffdaea" font-family="Arial,sans-serif" font-size="24">Full-stack developer</text>
+<text x="49" y="185" fill="#ffdaea" font-family="Arial,sans-serif" font-size="24">Making It Work</text>
 </svg>

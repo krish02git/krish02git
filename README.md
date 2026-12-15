@@ -1,16 +1,5 @@
-<img src="./bloom.svg" width="100%" alt="Krish · Full-stack developer" />
+<img src="./bloom.svg" width="100%" alt="Krish · Making It Work" />
 
-<p align="center">
-  <a href="https://krish.pdwcom.co.in/"><strong>Portfolio</strong></a>　·　<a href="https://leetcode.com/u/krish_kumaro_o/">LeetCode</a>　·　<a href="https://www.linkedin.com/in/krish-kumar-905b10419/">LinkedIn</a>　·　<a href="https://x.com/k0102rish">X</a>
-</p>
-
-### 🌸 What I’m building
-
-I like working on both sides of the **Run** button. In [**codeApp**](https://github.com/krish02git/code-app), that means building an editor that remembers your drafts and a service that runs your code in an isolated container.
-
-Try a practice problem in **C++, JavaScript, or Python**. Press <kbd>Ctrl</kbd> / <kbd>⌘</kbd> + <kbd>Enter</kbd> to run your solution, then check your submission history to see how it went.
-
-[Explore codeApp](https://github.com/krish02git/code-app)　·　[Set it up locally](https://github.com/krish02git/code-app#fresh-setup)　·　[Report a bug](https://github.com/krish02git/code-app/issues)
 
 ### Tools I use
 
