@@ -1,4 +1,4 @@
-<img src="./bloom.svg" width="100%" alt="Krish · Making It Work" />
+<img src="./bloom.svg?v=2" width="100%" alt="Krish · Making It Work" />
 
 
 ### Tools I use
