@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 230" width="960" height="230">
+<title>Krish · Full-stack developer</title>
+<defs>
+ <linearGradient id="night" x2="1" y2=".3"><stop stop-color="#140f20"/><stop offset="1" stop-color="#401832"/></linearGradient>
+ <linearGradient id="sun" x2="0" y2="1"><stop stop-color="#ffdccd"/><stop offset="1" stop-color="#ff4893"/></linearGradient>
+ <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse"><path d="M28 0H0V28" fill="none" stroke="#ff93bc" opacity=".1"/></pattern>
+ <g id="flower"><path id="petal" fill="#ffa3cc" d="M0 0Q-13-9-6-20L0-17 6-20Q13-9 0 0"/><use href="#petal" transform="rotate(72)"/><use href="#petal" transform="rotate(144)"/><use href="#petal" transform="rotate(216)"/><use href="#petal" transform="rotate(288)"/><circle r="5" fill="#db317d"/><circle r="2.5" fill="#ffe3bd"/></g>
+ <path id="star" d="M0-8Q1-1 8 0Q1 1 0 8Q-1 1-8 0Q-1-1 0-8" fill="#ffe2ee"/>
+ <style>@keyframes drift{0%{transform:translate(20px,-40px);opacity:0}20%,78%{opacity:1}100%{transform:translate(-90px,185px);opacity:0}}.fall{animation:drift 7s linear infinite}.b{animation-delay:-3s}.c{animation-delay:-5s}@media(prefers-reduced-motion:reduce){.fall{animation:none}}</style>
+</defs>
+<rect width="960" height="230" fill="url(#night)"/><rect width="960" height="230" fill="url(#grid)"/>
+<circle cx="717" cy="121" r="84" fill="url(#sun)"/>
+<path d="M410 230L540 180 600 195 680 148 720 168 835 107 960 172V230" fill="#88345c"/>
+<path d="M435 230L585 198 650 210 752 166 790 182 920 119 960 135V230" fill="#4b2145"/>
+<path d="M520 230L684 204 746 213 882 168 960 185V230" fill="#1b1024"/>
+<path d="M978 12Q901 80 822 82T700 47M896 67Q854 59 828 22M811 82Q780 95 761 120" fill="none" stroke="#1b1024" stroke-width="9" stroke-linecap="round"/>
+<use href="#flower" transform="translate(910 59) scale(1.45)"/><use href="#flower" transform="translate(865 64) rotate(35)"/><use href="#flower" transform="translate(831 26) scale(.8)"/><use href="#flower" transform="translate(805 85) scale(1.15)"/><use href="#flower" transform="translate(761 118) scale(.65)"/><use href="#flower" transform="translate(725 62) scale(.8)"/><use href="#flower" transform="translate(698 44) scale(.55)"/>
+<g fill="#ffc4de"><g class="fall"><ellipse cx="735" cy="55" rx="7" ry="3" transform="rotate(-30 735 55)"/></g><g class="fall b"><ellipse cx="884" cy="68" rx="4" ry="7"/></g><g class="fall c"><ellipse cx="639" cy="54" rx="6" ry="3"/></g></g>
+<use href="#star" x="537" y="60"/><use href="#star" x="587" y="136"/><use href="#star" x="458" y="177"/><use href="#star" x="649" y="32"/>
+<text x="48" y="56" fill="#ff99c4" font-family="monospace" font-size="17" letter-spacing="3">@KRISH02GIT</text>
+<text x="44" y="139" font-family="Arial,sans-serif" font-weight="bold" font-size="88" letter-spacing="-4" fill="#fff4f9">Krish<tspan fill="#ff64aa">.</tspan></text>
+<text x="49" y="185" fill="#ffdaea" font-family="Arial,sans-serif" font-size="24">Full-stack developer</text>
+</svg>
