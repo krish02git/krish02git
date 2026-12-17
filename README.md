@@ -19,7 +19,7 @@ I practice coding on LeetCode and build tools for solving problems in the browse
 ![Docker](https://img.shields.io/badge/-Docker-1674D1?style=flat-square&logo=docker&logoColor=white)
 ![Git](https://img.shields.io/badge/-Git-F05032?style=flat-square&logo=git&logoColor=white)
 
-## Currently building
+## What I've built
 
 - 🧩 **[codeApp](https://github.com/krish02git/code-app)** · An open-source coding platform where you can pick a problem, write and run a solution in the browser, and track your progress.
 
@@ -31,11 +31,11 @@ I practice coding on LeetCode and build tools for solving problems in the browse
 
 <img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=krish02git&amp;bg_color=1b1020&amp;color=ffb7d7&amp;line=ff59a4&amp;point=ffd9eb&amp;area=true&amp;area_color=e33b88&amp;hide_border=true&amp;custom_title=Daily%20contributions&amp;radius=8" width="100%" alt="Pink line graph of my daily GitHub contributions over the past month" />
 
-## What I'm doing
+## How codeApp works
 
-- Building the problem library and browser editor with **React and Vite**.
-- Tracking submissions and progress through an **Express API** backed by **MongoDB**.
-- Running submitted code in isolation with **Piston and Docker**.
+- The problem library and browser editor use **React and Vite**.
+- An **Express API** tracks submissions and progress in **MongoDB**.
+- **Piston and Docker** run submitted code in isolation.
 
 ## Connect with me
 
